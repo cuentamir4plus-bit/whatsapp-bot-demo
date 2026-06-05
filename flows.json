@@ -1,0 +1,22 @@
+{
+  "start": {
+    "message": "¡Hola! ¿En qué puedo ayudarte?\n1. Ver precios\n2. Contactar soporte\n3. Horarios",
+    "options": {
+      "1": "precios",
+      "2": "soporte",
+      "3": "horarios"
+    }
+  },
+  "precios": {
+    "message": "Nuestros planes:\n- Básico: $10/mes\n- Pro: $25/mes\n\nEscribí 0 para volver al menú.",
+    "options": { "0": "start" }
+  },
+  "soporte": {
+    "message": "Podés contactarnos por email a soporte@empresa.com\n\nEscribí 0 para volver al menú.",
+    "options": { "0": "start" }
+  },
+  "horarios": {
+    "message": "Atendemos lunes a viernes de 9 a 18hs.\n\nEscribí 0 para volver al menú.",
+    "options": { "0": "start" }
+  }
+}
